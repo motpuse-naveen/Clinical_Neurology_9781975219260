@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <package version="3.0" xml:lang="en" unique-identifier="pub-id" xmlns="http://www.idpf.org/2007/opf">
+ <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <dc:title id="t1" xml:lang="en">Comprehensive Review in Clinical Neurology, 3e</dc:title>
+    <meta refines="#t1" property="title-type">main</meta>
+    <meta refines="#t1" property="display-seq">1</meta>
+    <dc:identifier id="pub-id">978-1-975219-28-4</dc:identifier>
+    <meta refines="#pub-id" property="identifier-type" scheme="xsd:string">978-1-975219-28-4</meta>
+    <dc:language>en</dc:language>
+    <dc:creator id="auth1">Esteban Cheng-Ching, MD</dc:creator>
+    <meta refines="#auth1" property="role" scheme="marc:relators" id="role">aut</meta>
+    <meta refines="#auth1" property="file-as">Cheng-Ching, Esteban</meta>
+    <meta refines="#auth1" property="display-seq">1</meta>
+    <dc:creator id="auth2">Eric P. Baron, DO</dc:creator>
+    <meta refines="#auth2" property="role" scheme="marc:relators" id="role1">aut</meta>
+    <meta refines="#auth2" property="file-as">Baron, Eric P.</meta>
+    <meta refines="#auth2" property="display-seq">2</meta>
+    <dc:creator id="auth3">Suraj Rajan, MSc, MD</dc:creator>
+    <meta refines="#auth3" property="role" scheme="marc:relators" id="role2">aut</meta>
+    <meta refines="#auth3" property="file-as">Rajan, Suraj</meta>
+    <meta refines="#auth3" property="display-seq">3</meta>
+    <dc:creator id="auth4">Ahsan Moosa Naduvil Valappil, MD</dc:creator>
+    <meta refines="#auth4" property="role" scheme="marc:relators" id="role3">aut</meta>
+    <meta refines="#auth4" property="file-as">Valappil, Ahsan Moosa Naduvil</meta>
+    <meta refines="#auth4" property="display-seq">4</meta>
+    <dc:rights>Copyright &#169; 2026 Wolters Kluwer</dc:rights>
+    <meta property="dcterms:identifer" id="isbn">urn:isbn:978-1-975219-28-4</meta>
+    <meta property="dcterms:publisher">Wolters Kluwer</meta>
+    <meta property="dcterms:language">en</meta>
+    <meta property="dcterms:modified">2025-08-29T18:15:02Z</meta>
+    <meta property="dcterms:date">2026</meta>
+    <meta property="schema:accessMode">textual</meta>
+    <meta property="schema:accessMode">visual</meta>
+	<meta property="schema:accessibilityFeature">alternativeText</meta>
+	<meta property="schema:accessModeSufficient">textual,visual</meta>
+	<meta property="schema:accessModeSufficient">textual</meta> 
+    <meta property="schema:accessibilityFeature">tableOfContents</meta>
+    <meta property="schema:accessibilityFeature">readingOrder</meta>
+	<meta property="schema:accessibilityFeature">pageBreakMarkers</meta>
+	<meta property="schema:accessibilityFeature">pageNavigation</meta>
+	<meta property="schema:accessibilityFeature">ARIA</meta>
+	<meta property="schema:accessibilityFeature">structuralNavigation</meta>
+	<meta property="schema:accessibilityFeature">displayTransformability</meta>
+    <meta property="schema:accessibilityHazard">none</meta>
+    <meta property="schema:accessibilityFeature">index</meta>
+	<meta property="schema:accessibilitySummary">This publication conforms to the EPUB Accessibility specification at WCAG 2.2 Level AA. There are multiple linked references to various figures, tables and footnotes in this EPUB however there are no back links provided for figures and tables.</meta>
+	<dc:source id="pageBreakSource">urn:isbn:9781975219260</dc:source>
+    <meta property="pageBreakSource">urn:isbn:9781975219260</meta>
+    <meta name="cover" content="my_cover_image"/>
+	</metadata>
+	<manifest>
+		<item id="nav" properties="nav" href="nav.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+		<item id="cvi" href="s9ml/front_matter/cvi.xhtml" media-type="application/xhtml+xml"/>
+		<item id="tp" href="s9ml/front_matter/tp.xhtml" media-type="application/xhtml+xml"/>
+		<item id="cop" href="s9ml/front_matter/cop.xhtml" media-type="application/xhtml+xml"/>
+		<item id="pre" href="s9ml/front_matter/pref.xhtml" media-type="application/xhtml+xml"/>
+		<item id="pre1" href="s9ml/front_matter/pref1.xhtml" media-type="application/xhtml+xml"/>
+		<item id="pre2" href="s9ml/front_matter/pref2.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ack" href="s9ml/front_matter/ack.xhtml" media-type="application/xhtml+xml"/>
+		<item id="contrib" href="s9ml/front_matter/contrib.xhtml" media-type="application/xhtml+xml"/>
+		<item id="abb" href="s9ml/front_matter/abb.xhtml" media-type="application/xhtml+xml"/>
+		<item id="toc" href="s9ml/front_matter/toc.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch001" href="s9ml/chapter001/ch001.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch002" href="s9ml/chapter002/ch002.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch003" href="s9ml/chapter003/ch003.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch004" href="s9ml/chapter004/ch004.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch005" href="s9ml/chapter005/ch005.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch006" href="s9ml/chapter006/ch006.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch007" href="s9ml/chapter007/ch007.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch008" href="s9ml/chapter008/ch008.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch009" href="s9ml/chapter009/ch009.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch010" href="s9ml/chapter010/ch010.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch011" href="s9ml/chapter011/ch011.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch012" href="s9ml/chapter012/ch012.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch013" href="s9ml/chapter013/ch013.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch014" href="s9ml/chapter014/ch014.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch015" href="s9ml/chapter015/ch015.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch016" href="s9ml/chapter016/ch016.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch017" href="s9ml/chapter017/ch017.xhtml" media-type="application/xhtml+xml"/>
+		<item id="ch018" href="s9ml/chapter018/ch018.xhtml" media-type="application/xhtml+xml"/>
+		<item id="Index" href="s9ml/back_matter/Index.xhtml" media-type="application/xhtml+xml"/>
+		<item id="css" href="assets/css/style.css" media-type="text/css"/>
+		<item id="my_cover_image" href="img/toc_thumbs/cover.jpg" media-type="image/jpeg"/>
+		<item id="img1-1" href="img/chapter001/ff1-1.jpg" media-type="image/jpeg"/>
+		<item id="img1-10" href="img/chapter001/ff1-10.jpg" media-type="image/jpeg"/>
+		<item id="img1-11" href="img/chapter001/ff1-11.jpg" media-type="image/jpeg"/>
+		<item id="img1-2" href="img/chapter001/ff1-2.jpg" media-type="image/jpeg"/>
+		<item id="img1-3" href="img/chapter001/ff1-3.jpg" media-type="image/jpeg"/>
+		<item id="img1-4" href="img/chapter001/ff1-4.jpg" media-type="image/jpeg"/>
+		<item id="img1-5" href="img/chapter001/ff1-5.jpg" media-type="image/jpeg"/>
+		<item id="img1-6" href="img/chapter001/ff1-6.jpg" media-type="image/jpeg"/>
+		<item id="img1-7" href="img/chapter001/ff1-7.jpg" media-type="image/jpeg"/>
+		<item id="img1-8" href="img/chapter001/ff1-8.jpg" media-type="image/jpeg"/>
+		<item id="img1-9" href="img/chapter001/ff1-9.jpg" media-type="image/jpeg"/>
+		<item id="img2-1" href="img/chapter002/ff2-1.jpg" media-type="image/jpeg"/>
+		<item id="img2-10" href="img/chapter002/ff2-10.jpg" media-type="image/jpeg"/>
+		<item id="img2-11" href="img/chapter002/ff2-11.jpg" media-type="image/jpeg"/>
+		<item id="img2-12" href="img/chapter002/ff2-12.jpg" media-type="image/jpeg"/>
+		<item id="img2-13" href="img/chapter002/ff2-13.jpg" media-type="image/jpeg"/>
+		<item id="img2-14" href="img/chapter002/ff2-14.jpg" media-type="image/jpeg"/>
+		<item id="img2-15" href="img/chapter002/ff2-15.jpg" media-type="image/jpeg"/>
+		<item id="img2-16" href="img/chapter002/ff2-16.jpg" media-type="image/jpeg"/>
+		<item id="img2-17" href="img/chapter002/ff2-17.jpg" media-type="image/jpeg"/>
+		<item id="img2-18" href="img/chapter002/ff2-18.jpg" media-type="image/jpeg"/>
+		<item id="img2-19" href="img/chapter002/ff2-19.jpg" media-type="image/jpeg"/>
+		<item id="img2-2" href="img/chapter002/ff2-2.jpg" media-type="image/jpeg"/>
+		<item id="img2-20" href="img/chapter002/ff2-20.jpg" media-type="image/jpeg"/>
+		<item id="img2-21" href="img/chapter002/ff2-21.jpg" media-type="image/jpeg"/>
+		<item id="img2-22" href="img/chapter002/ff2-22.jpg" media-type="image/jpeg"/>
+		<item id="img2-23" href="img/chapter002/ff2-23.jpg" media-type="image/jpeg"/>
+		<item id="img2-24" href="img/chapter002/ff2-24.jpg" media-type="image/jpeg"/>
+		<item id="img2-25" href="img/chapter002/ff2-25.jpg" media-type="image/jpeg"/>
+		<item id="img2-3" href="img/chapter002/ff2-3.jpg" media-type="image/jpeg"/>
+		<item id="img2-4" href="img/chapter002/ff2-4.jpg" media-type="image/jpeg"/>
+		<item id="img2-5" href="img/chapter002/ff2-5.jpg" media-type="image/jpeg"/>
+		<item id="img2-6" href="img/chapter002/ff2-6.jpg" media-type="image/jpeg"/>
+		<item id="img2-7" href="img/chapter002/ff2-7.jpg" media-type="image/jpeg"/>
+		<item id="img2-8" href="img/chapter002/ff2-8.jpg" media-type="image/jpeg"/>
+		<item id="img2-9" href="img/chapter002/ff2-9.jpg" media-type="image/jpeg"/>
+		<item id="img3-1" href="img/chapter003/ff3-1.jpg" media-type="image/jpeg"/>
+		<item id="img3-10" href="img/chapter003/ff3-10.jpg" media-type="image/jpeg"/>
+		<item id="img3-11" href="img/chapter003/ff3-11.jpg" media-type="image/jpeg"/>
+		<item id="img3-12" href="img/chapter003/ff3-12.jpg" media-type="image/jpeg"/>
+		<item id="img3-13" href="img/chapter003/ff3-13.jpg" media-type="image/jpeg"/>
+		<item id="img3-2" href="img/chapter003/ff3-2.jpg" media-type="image/jpeg"/>
+		<item id="img3-3" href="img/chapter003/ff3-3.jpg" media-type="image/jpeg"/>
+		<item id="img3-4" href="img/chapter003/ff3-4.jpg" media-type="image/jpeg"/>
+		<item id="img3-5" href="img/chapter003/ff3-5.jpg" media-type="image/jpeg"/>
+		<item id="img3-6" href="img/chapter003/ff3-6.jpg" media-type="image/jpeg"/>
+		<item id="img3-7" href="img/chapter003/ff3-7.jpg" media-type="image/jpeg"/>
+		<item id="img3-8" href="img/chapter003/ff3-8.jpg" media-type="image/jpeg"/>
+		<item id="img3-9" href="img/chapter003/ff3-9.jpg" media-type="image/jpeg"/>
+		<item id="img4-1" href="img/chapter004/ff4-1.jpg" media-type="image/jpeg"/>
+		<item id="img4-2" href="img/chapter004/ff4-2.jpg" media-type="image/jpeg"/>
+		<item id="img4-3" href="img/chapter004/ff4-3.jpg" media-type="image/jpeg"/>
+		<item id="img259-1" href="img/chapter005/259-1.jpg" media-type="image/jpeg"/>
+		<item id="img5-1" href="img/chapter005/ff5-1.jpg" media-type="image/jpeg"/>
+		<item id="img5-10" href="img/chapter005/ff5-10.jpg" media-type="image/jpeg"/>
+		<item id="img5-11" href="img/chapter005/ff5-11.jpg" media-type="image/jpeg"/>
+		<item id="img5-12" href="img/chapter005/ff5-12.jpg" media-type="image/jpeg"/>
+		<item id="img5-13" href="img/chapter005/ff5-13.jpg" media-type="image/jpeg"/>
+		<item id="img5-2" href="img/chapter005/ff5-2.jpg" media-type="image/jpeg"/>
+		<item id="img5-3" href="img/chapter005/ff5-3.jpg" media-type="image/jpeg"/>
+		<item id="img5-4" href="img/chapter005/ff5-4.jpg" media-type="image/jpeg"/>
+		<item id="img5-5" href="img/chapter005/ff5-5.jpg" media-type="image/jpeg"/>
+		<item id="img5-6" href="img/chapter005/ff5-6.jpg" media-type="image/jpeg"/>
+		<item id="img5-7" href="img/chapter005/ff5-7.jpg" media-type="image/jpeg"/>
+		<item id="img5-8" href="img/chapter005/ff5-8.jpg" media-type="image/jpeg"/>
+		<item id="img5-9" href="img/chapter005/ff5-9.jpg" media-type="image/jpeg"/>
+		<item id="img6-1" href="img/chapter006/ff6-1.jpg" media-type="image/jpeg"/>
+		<item id="img6-10" href="img/chapter006/ff6-10.jpg" media-type="image/jpeg"/>
+		<item id="img6-2" href="img/chapter006/ff6-2.jpg" media-type="image/jpeg"/>
+		<item id="img6-3" href="img/chapter006/ff6-3.jpg" media-type="image/jpeg"/>
+		<item id="img6-4" href="img/chapter006/ff6-4.jpg" media-type="image/jpeg"/>
+		<item id="img6-5" href="img/chapter006/ff6-5.jpg" media-type="image/jpeg"/>
+		<item id="img6-6" href="img/chapter006/ff6-6.jpg" media-type="image/jpeg"/>
+		<item id="img6-7" href="img/chapter006/ff6-7.jpg" media-type="image/jpeg"/>
+		<item id="img6-8" href="img/chapter006/ff6-8.jpg" media-type="image/jpeg"/>
+		<item id="img6-9" href="img/chapter006/ff6-9.jpg" media-type="image/jpeg"/>
+		<item id="img7-1" href="img/chapter007/ff7-1.jpg" media-type="image/jpeg"/>
+		<item id="img7-10" href="img/chapter007/ff7-10.jpg" media-type="image/jpeg"/>
+		<item id="img7-11" href="img/chapter007/ff7-11.jpg" media-type="image/jpeg"/>
+		<item id="img7-12" href="img/chapter007/ff7-12.jpg" media-type="image/jpeg"/>
+		<item id="img7-2" href="img/chapter007/ff7-2.jpg" media-type="image/jpeg"/>
+		<item id="img7-3" href="img/chapter007/ff7-3.jpg" media-type="image/jpeg"/>
+		<item id="img7-4" href="img/chapter007/ff7-4.jpg" media-type="image/jpeg"/>
+		<item id="img7-5" href="img/chapter007/ff7-5.jpg" media-type="image/jpeg"/>
+		<item id="img7-6" href="img/chapter007/ff7-6.jpg" media-type="image/jpeg"/>
+		<item id="img7-7" href="img/chapter007/ff7-7.jpg" media-type="image/jpeg"/>
+		<item id="img7-8" href="img/chapter007/ff7-8.jpg" media-type="image/jpeg"/>
+		<item id="img7-9" href="img/chapter007/ff7-9.jpg" media-type="image/jpeg"/>
+		<item id="img8-1" href="img/chapter008/ff8-1.jpg" media-type="image/jpeg"/>
+		<item id="img8-10" href="img/chapter008/ff8-10.jpg" media-type="image/jpeg"/>
+		<item id="img8-11" href="img/chapter008/ff8-11.jpg" media-type="image/jpeg"/>
+		<item id="img8-12" href="img/chapter008/ff8-12.jpg" media-type="image/jpeg"/>
+		<item id="img8-13" href="img/chapter008/ff8-13.jpg" media-type="image/jpeg"/>
+		<item id="img8-14" href="img/chapter008/ff8-14.jpg" media-type="image/jpeg"/>
+		<item id="img8-15" href="img/chapter008/ff8-15.jpg" media-type="image/jpeg"/>
+		<item id="img8-16" href="img/chapter008/ff8-16.jpg" media-type="image/jpeg"/>
+		<item id="img8-17" href="img/chapter008/ff8-17.jpg" media-type="image/jpeg"/>
+		<item id="img8-18" href="img/chapter008/ff8-18.jpg" media-type="image/jpeg"/>
+		<item id="img8-19" href="img/chapter008/ff8-19.jpg" media-type="image/jpeg"/>
+		<item id="img8-2" href="img/chapter008/ff8-2.jpg" media-type="image/jpeg"/>
+		<item id="img8-20" href="img/chapter008/ff8-20.jpg" media-type="image/jpeg"/>
+		<item id="img8-3" href="img/chapter008/ff8-3.jpg" media-type="image/jpeg"/>
+		<item id="img8-4" href="img/chapter008/ff8-4.jpg" media-type="image/jpeg"/>
+		<item id="img8-5" href="img/chapter008/ff8-5.jpg" media-type="image/jpeg"/>
+		<item id="img8-6" href="img/chapter008/ff8-6.jpg" media-type="image/jpeg"/>
+		<item id="img8-7" href="img/chapter008/ff8-7.jpg" media-type="image/jpeg"/>
+		<item id="img8-8" href="img/chapter008/ff8-8.jpg" media-type="image/jpeg"/>
+		<item id="img8-9" href="img/chapter008/ff8-9.jpg" media-type="image/jpeg"/>
+		<item id="img9-1" href="img/chapter009/ff9-1.jpg" media-type="image/jpeg"/>
+		<item id="img9-2" href="img/chapter009/ff9-2.jpg" media-type="image/jpeg"/>
+		<item id="img9-3" href="img/chapter009/ff9-3.jpg" media-type="image/jpeg"/>
+		<item id="img9-4" href="img/chapter009/ff9-4.jpg" media-type="image/jpeg"/>
+		<item id="img9-5" href="img/chapter009/ff9-5.jpg" media-type="image/jpeg"/>
+		<item id="img9-6" href="img/chapter009/ff9-6.jpg" media-type="image/jpeg"/>
+		<item id="img9-7" href="img/chapter009/ff9-7.jpg" media-type="image/jpeg"/>
+		<item id="img9-8" href="img/chapter009/ff9-8.jpg" media-type="image/jpeg"/>
+		<item id="img9-9" href="img/chapter009/ff9-9.jpg" media-type="image/jpeg"/>
+		<item id="img10-1" href="img/chapter010/ff10-1.jpg" media-type="image/jpeg"/>
+		<item id="img10-10" href="img/chapter010/ff10-10.jpg" media-type="image/jpeg"/>
+		<item id="img10-2" href="img/chapter010/ff10-2.jpg" media-type="image/jpeg"/>
+		<item id="img10-3" href="img/chapter010/ff10-3.jpg" media-type="image/jpeg"/>
+		<item id="img10-4" href="img/chapter010/ff10-4.jpg" media-type="image/jpeg"/>
+		<item id="img10-5" href="img/chapter010/ff10-5.jpg" media-type="image/jpeg"/>
+		<item id="img10-6" href="img/chapter010/ff10-6.jpg" media-type="image/jpeg"/>
+		<item id="img10-7" href="img/chapter010/ff10-7.jpg" media-type="image/jpeg"/>
+		<item id="img10-8" href="img/chapter010/ff10-8.jpg" media-type="image/jpeg"/>
+		<item id="img10-9" href="img/chapter010/ff10-9.jpg" media-type="image/jpeg"/>
+		<item id="imgt10-4" href="img/chapter010/tt10-4.jpg" media-type="image/jpeg"/>
+		<item id="imgt10-5" href="img/chapter010/tt10-5.jpg" media-type="image/jpeg"/>
+		<item id="img11-1" href="img/chapter011/ff11-1.jpg" media-type="image/jpeg"/>
+		<item id="img11-2" href="img/chapter011/ff11-2.jpg" media-type="image/jpeg"/>
+		<item id="img11-3" href="img/chapter011/ff11-3.jpg" media-type="image/jpeg"/>
+		<item id="img11-4" href="img/chapter011/ff11-4.jpg" media-type="image/jpeg"/>
+		<item id="img11-5" href="img/chapter011/ff11-5.jpg" media-type="image/jpeg"/>
+		<item id="img12-1" href="img/chapter012/ff12-1.jpg" media-type="image/jpeg"/>
+		<item id="img12-10" href="img/chapter012/ff12-10.jpg" media-type="image/jpeg"/>
+		<item id="img12-11" href="img/chapter012/ff12-11.jpg" media-type="image/jpeg"/>
+		<item id="img12-12" href="img/chapter012/ff12-12.jpg" media-type="image/jpeg"/>
+		<item id="img12-13" href="img/chapter012/ff12-13.jpg" media-type="image/jpeg"/>
+		<item id="img12-2" href="img/chapter012/ff12-2.jpg" media-type="image/jpeg"/>
+		<item id="img12-3" href="img/chapter012/ff12-3.jpg" media-type="image/jpeg"/>
+		<item id="img12-4" href="img/chapter012/ff12-4.jpg" media-type="image/jpeg"/>
+		<item id="img12-5" href="img/chapter012/ff12-5.jpg" media-type="image/jpeg"/>
+		<item id="img12-6" href="img/chapter012/ff12-6.jpg" media-type="image/jpeg"/>
+		<item id="img12-7" href="img/chapter012/ff12-7.jpg" media-type="image/jpeg"/>
+		<item id="img12-8" href="img/chapter012/ff12-8.jpg" media-type="image/jpeg"/>
+		<item id="img12-9" href="img/chapter012/ff12-9.jpg" media-type="image/jpeg"/>
+		<item id="img14-1" href="img/chapter014/ff14-1.jpg" media-type="image/jpeg"/>
+		<item id="img14-10" href="img/chapter014/ff14-10.jpg" media-type="image/jpeg"/>
+		<item id="img14-11" href="img/chapter014/ff14-11.jpg" media-type="image/jpeg"/>
+		<item id="img14-12" href="img/chapter014/ff14-12.jpg" media-type="image/jpeg"/>
+		<item id="img14-13" href="img/chapter014/ff14-13.jpg" media-type="image/jpeg"/>
+		<item id="img14-14" href="img/chapter014/ff14-14.jpg" media-type="image/jpeg"/>
+		<item id="img14-15" href="img/chapter014/ff14-15.jpg" media-type="image/jpeg"/>
+		<item id="img14-16" href="img/chapter014/ff14-16.jpg" media-type="image/jpeg"/>
+		<item id="img14-17" href="img/chapter014/ff14-17.jpg" media-type="image/jpeg"/>
+		<item id="img14-18" href="img/chapter014/ff14-18.jpg" media-type="image/jpeg"/>
+		<item id="img14-19" href="img/chapter014/ff14-19.jpg" media-type="image/jpeg"/>
+		<item id="img14-2" href="img/chapter014/ff14-2.jpg" media-type="image/jpeg"/>
+		<item id="img14-20" href="img/chapter014/ff14-20.jpg" media-type="image/jpeg"/>
+		<item id="img14-21" href="img/chapter014/ff14-21.jpg" media-type="image/jpeg"/>
+		<item id="img14-22" href="img/chapter014/ff14-22.jpg" media-type="image/jpeg"/>
+		<item id="img14-23" href="img/chapter014/ff14-23.jpg" media-type="image/jpeg"/>
+		<item id="img14-3" href="img/chapter014/ff14-3.jpg" media-type="image/jpeg"/>
+		<item id="img14-4" href="img/chapter014/ff14-4.jpg" media-type="image/jpeg"/>
+		<item id="img14-5" href="img/chapter014/ff14-5.jpg" media-type="image/jpeg"/>
+		<item id="img14-6" href="img/chapter014/ff14-6.jpg" media-type="image/jpeg"/>
+		<item id="img14-7" href="img/chapter014/ff14-7.jpg" media-type="image/jpeg"/>
+		<item id="img14-8" href="img/chapter014/ff14-8.jpg" media-type="image/jpeg"/>
+		<item id="img14-9" href="img/chapter014/ff14-9.jpg" media-type="image/jpeg"/>
+		<item id="img15-1" href="img/chapter015/ff15-1.jpg" media-type="image/jpeg"/>
+		<item id="img15-10" href="img/chapter015/ff15-10.jpg" media-type="image/jpeg"/>
+		<item id="img15-11" href="img/chapter015/ff15-11.jpg" media-type="image/jpeg"/>
+		<item id="img15-2" href="img/chapter015/ff15-2.jpg" media-type="image/jpeg"/>
+		<item id="img15-3" href="img/chapter015/ff15-3.jpg" media-type="image/jpeg"/>
+		<item id="img15-4" href="img/chapter015/ff15-4.jpg" media-type="image/jpeg"/>
+		<item id="img15-5" href="img/chapter015/ff15-5.jpg" media-type="image/jpeg"/>
+		<item id="img15-6" href="img/chapter015/ff15-6.jpg" media-type="image/jpeg"/>
+		<item id="img15-7" href="img/chapter015/ff15-7.jpg" media-type="image/jpeg"/>
+		<item id="img15-8" href="img/chapter015/ff15-8.jpg" media-type="image/jpeg"/>
+		<item id="img15-9" href="img/chapter015/ff15-9.jpg" media-type="image/jpeg"/>
+		<item id="img16-1" href="img/chapter016/ff16-1.jpg" media-type="image/jpeg"/>
+		<item id="img16-2" href="img/chapter016/ff16-2.jpg" media-type="image/jpeg"/>
+		<item id="img18-1" href="img/chapter018/ff18-1.jpg" media-type="image/jpeg"/>
+		<item id="img18-2" href="img/chapter018/ff18-2.jpg" media-type="image/jpeg"/>
+		<item id="img18-3" href="img/chapter018/ff18-3.jpg" media-type="image/jpeg"/>
+		<item id="imglogo" href="img/front_matter/logo.jpg" media-type="image/jpeg"/>
+
+
+<item id="font1" href="assets/fonts/SourceSansPro-Black.ttf" media-type="application/vnd.ms-opentype"/>
+<item id="font2" href="assets/fonts/SourceSansPro-BlackItalic.ttf" media-type="application/vnd.ms-opentype"/>
+<item id="font4" href="assets/fonts/SourceSansPro-BoldItalic.ttf" media-type="application/vnd.ms-opentype"/>
+<item id="font5" href="assets/fonts/SourceSansPro-ExtraLight.ttf" media-type="application/vnd.ms-opentype"/>
+<item id="font6" href="assets/fonts/SourceSansPro-ExtraLightItalic.ttf" media-type="application/vnd.ms-opentype"/>
+<item id="font7" href="assets/fonts/SourceSansPro-Italic.ttf" media-type="application/vnd.ms-opentype"/>
+<item id="font9" href="assets/fonts/SourceSansPro-LightItalic.ttf" media-type="application/vnd.ms-opentype"/>
+<item id="font12" href="assets/fonts/SourceSansPro-SemiboldItalic.ttf" media-type="application/vnd.ms-opentype"/>
+<item href="assets/fonts/SourceSansPro-Bold.ttf" id="item-4910" media-type="application/vnd.ms-opentype"></item>
+<item href="assets/fonts/SourceSansPro-BoldIt.ttf" id="item-4912" media-type="application/vnd.ms-opentype"></item>
+<item href="assets/fonts/SourceSansPro-It.ttf" id="item-4914" media-type="application/vnd.ms-opentype"></item>
+<item href="assets/fonts/SourceSansPro-Light.ttf" id="item-4916" media-type="application/vnd.ms-opentype"></item>
+<item href="assets/fonts/SourceSansPro-LightIt.ttf" id="item-4918" media-type="application/vnd.ms-opentype"></item>
+<item href="assets/fonts/SourceSansPro-Regular.ttf" id="item-4920" media-type="application/vnd.ms-opentype"></item>
+<item href="assets/fonts/SourceSansPro-Semibold.ttf" id="item-4922" media-type="application/vnd.ms-opentype"></item>
+<item href="assets/fonts/SourceSansPro-SemiboldIt.ttf" id="item-4924" media-type="application/vnd.ms-opentype"></item>
+    <item href="assets/image_zoom/index.xhtml" properties="scripted" id="html_zoom" media-type="application/xhtml+xml"></item>
+    <item href="assets/image_zoom/iscroll-zoom.js" id="item1-04" media-type="application/javascript"></item>
+    <item href="assets/image_zoom/jquery-3.1.1.min.js" id="item1-01" media-type="application/javascript"></item>
+    <item href="assets/image_zoom/jquery-ui.js" id="item1-02" media-type="application/javascript"></item>
+    <item href="assets/image_zoom/jquery.ui.touch-punch.min.js" id="item1-03" media-type="application/javascript"></item>
+    <item href="assets/image_zoom/loading.gif" id="item5-2" media-type="image/gif"></item>
+    <item href="assets/image_zoom/main.js" id="item1-05" media-type="application/javascript"></item>
+    <item href="assets/image_zoom/scale.js" id="item1-06" media-type="application/javascript"></item>
+    <item href="assets/css/zoom.css" id="item1-07" media-type="text/css"></item>  
+    <item href="assets/css/jquery-ui.css" id="item1-09" media-type="text/css"></item>  
+    <item href="assets/css/main.css" id="item1-08" media-type="text/css"></item>  
+	<item href="assets/css/text-image.css" id="item-4866" media-type="text/css"></item>
+    <item href="assets/css/media.css" id="item1-07a" media-type="text/css"></item>  
+    <item href="assets/js/habitat_platform.js" id="item-4927" media-type="application/javascript"></item>
+    <item href="img/front_matter/loading.gif" id="item-3" media-type="image/gif"></item>
+    <item href="assets/img/img1.png" id="item-4" media-type="image/png"></item>
+    <item href="assets/img/icon1.png" id="item-15" media-type="image/png"></item>
+    <item href="assets/img/band.png" id="item-4926" media-type="image/png"></item>
+    <item href="assets/img/stub-landscape.png" id="item-4841" media-type="image/png"></item>
+    <item href="assets/img/publisher-logo.png" id="item-4842" media-type="image/png"></item>
+    <item href="assets/img/equation-sample.png" id="item-4843" media-type="image/png"></item>
+    <item href="assets/img/icon.png" id="item-4844" media-type="image/png"></item>
+    <item href="assets/img/stub-portrait.png" id="item-4845" media-type="image/png"></item>
+    <item href="assets/img/icon3.png" id="item-4846" media-type="image/png"></item>
+    <item href="assets/img/icon2.png" id="item-4847" media-type="image/png"></item>
+    <item href="assets/img/figure-unavailable.png" id="item-4848" media-type="image/png"></item>
+    <item href="assets/img/temp-icon.svg" id="item-4849" media-type="image/svg+xml"></item>
+    <item href="assets/img/zoom.png" id="item3-15" media-type="image/png"></item>
+		<item href="Quiz/quiz_package/css/bootstrap.css" id="css33" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/jquery.circliful.css" id="css34" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/jquery.mxpage.css" id="css35" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/style.css" id="css38" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/wtf-forms.css" id="css39" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/aero.css" id="css40" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/blue.css" id="css41" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/green.css" id="css42" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/grey.css" id="css43" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/minimal.css" id="css44" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/orange.css" id="css45" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/pink.css" id="css46" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/purple.css" id="css47" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/red.css" id="css48" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/yellow.css" id="css49" media-type="text/css"/>
+		<item href="Quiz/quiz_package/css/icheck/_all.css" id="css50" media-type="text/css"/>
+		<item href="Quiz/quiz_package/js/activity.js" id="js87" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/bootstrap.js" id="js88" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/data.js" id="js89" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/icheck.js" id="js90" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/jquery-1.10.2.js" id="js91" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/jquery-2.1.4.min.js" id="js92" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/jquery-ui.min.js" id="js93" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/jquery.circliful.min.js" id="js94" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/jquery.mxpage.js" id="js95" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/jquery.ui.touch-punch.min.js" id="js96" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/perfect-scrollbar.js" id="js98" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/preloader.js" id="js99" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/jquery-1.11.2.ui.min.js" id="js99111a11" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/jquery-2.1.3.min.js" id="js99111a" media-type="application/javascript"/>
+
+		<item href="assets/js/video-insert.js" id="js101" media-type="application/javascript"/>
+		<item href="Quiz/quiz_package/js/video-insert.js" id="js101a" media-type="application/javascript"/>
+		<item id="img-71" href="Quiz/quiz_package/images/arrow.svg" media-type="image/svg+xml"/>
+		<item id="img-72" href="Quiz/quiz_package/images/back_circle.svg" media-type="image/svg+xml"/>
+		<item id="img-73" href="Quiz/quiz_package/images/cross-black.svg" media-type="image/svg+xml"/>
+		<item id="img-74" href="Quiz/quiz_package/images/cross-blue.svg" media-type="image/svg+xml"/>
+		<item id="img-75" href="Quiz/quiz_package/images/cross-small.svg" media-type="image/svg+xml"/>
+		<item id="img-76" href="Quiz/quiz_package/images/cross-white.svg" media-type="image/svg+xml"/>
+		<item id="img-77" href="Quiz/quiz_package/images/cross.svg" media-type="image/svg+xml"/>
+		<item id="img-78" href="Quiz/quiz_package/images/down_arrow.svg" media-type="image/svg+xml"/>
+		<item id="img-79" href="Quiz/quiz_package/images/icon-blue.svg" media-type="image/svg+xml"/>
+		<item id="img-80" href="Quiz/quiz_package/images/intro-img.svg" media-type="image/svg+xml"/>
+		<item id="img-81" href="Quiz/quiz_package/images/next_circle.svg" media-type="image/svg+xml"/>
+		<item id="img-82" href="Quiz/quiz_package/images/read_more.svg" media-type="image/svg+xml"/>
+		<item id="img-83" href="Quiz/quiz_package/images/tick-small.svg" media-type="image/svg+xml"/>
+		<item id="img-84" href="Quiz/quiz_package/images/tick-white.svg" media-type="image/svg+xml"/>
+		<item id="img-85" href="Quiz/quiz_package/images/tick.svg" media-type="image/svg+xml"/>	
+		<item id="img-366" href="Quiz/quiz_package/css/icheck/aero.png" media-type="image/png"/>
+		<item id="img-367" href="Quiz/quiz_package/css/icheck/aero@2x.png" media-type="image/png"/>
+		<item id="img-368" href="Quiz/quiz_package/css/icheck/blue.png" media-type="image/png"/>
+		<item id="img-369" href="Quiz/quiz_package/css/icheck/blue@2x.png" media-type="image/png"/>
+		<item id="img-370" href="Quiz/quiz_package/css/icheck/green.png" media-type="image/png"/>
+		<item id="img-371" href="Quiz/quiz_package/css/icheck/green@2x.png" media-type="image/png"/>
+		<item id="img-372" href="Quiz/quiz_package/css/icheck/grey.png" media-type="image/png"/>
+		<item id="img-373" href="Quiz/quiz_package/css/icheck/grey@2x.png" media-type="image/png"/>
+		<item id="img-374" href="Quiz/quiz_package/css/icheck/minimal.png" media-type="image/png"/>
+		<item id="img-375" href="Quiz/quiz_package/css/icheck/minimal@2x.png" media-type="image/png"/>
+		<item id="img-376" href="Quiz/quiz_package/css/icheck/orange.png" media-type="image/png"/>
+		<item id="img-377" href="Quiz/quiz_package/css/icheck/orange@2x.png" media-type="image/png"/>
+		<item id="img-378" href="Quiz/quiz_package/css/icheck/pink.png" media-type="image/png"/>
+		<item id="img-379" href="Quiz/quiz_package/css/icheck/pink@2x.png" media-type="image/png"/>
+		<item id="img-380" href="Quiz/quiz_package/css/icheck/purple.png" media-type="image/png"/>
+		<item id="img-381" href="Quiz/quiz_package/css/icheck/purple@2x.png" media-type="image/png"/>
+		<item id="img-382" href="Quiz/quiz_package/css/icheck/red.png" media-type="image/png"/>
+		<item id="img-383" href="Quiz/quiz_package/css/icheck/red@2x.png" media-type="image/png"/>
+		<item id="img-384" href="Quiz/quiz_package/css/icheck/yellow.png" media-type="image/png"/>
+		<item id="img-385" href="Quiz/quiz_package/css/icheck/yellow@2x.png" media-type="image/png"/>
+		<item id="img-386" href="Quiz/quiz_package/images/check.png" media-type="image/png"/>
+		<item id="img-387" href="Quiz/quiz_package/images/check_or.png" media-type="image/png"/>
+		<item id="img-388" href="Quiz/quiz_package/images/feedback.png" media-type="image/png"/>
+		<item id="img-389" href="Quiz/quiz_package/images/feedback11.png" media-type="image/png"/>
+		<item id="img-390" href="Quiz/quiz_package/images/feedback_V1.png" media-type="image/png"/>
+		<item id="img-391" href="Quiz/quiz_package/images/round.png" media-type="image/png"/>
+		<item id="img-476" href="Quiz/quiz_package/images/loading.gif" media-type="image/gif"/>
+		<item href="Quiz/quiz_package/fonts/FiraSans-Bold.otf" id="fontNew_110" media-type="application/vnd.ms-opentype"/>
+		<item href="Quiz/quiz_package/fonts/FiraSans-ExtraBold.otf" id="fontNew_111" media-type="application/vnd.ms-opentype"/>
+		<item href="Quiz/quiz_package/fonts/FiraSans-Light.otf" id="fontNew_112" media-type="application/vnd.ms-opentype"/>
+		<item href="Quiz/quiz_package/fonts/FiraSans-Regular.otf" id="fontNew_113" media-type="application/vnd.ms-opentype"/>
+		<item id="ht-01" href="Quiz/quiz01/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-02" href="Quiz/quiz02/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-03" href="Quiz/quiz03/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-04" href="Quiz/quiz04/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-05" href="Quiz/quiz05/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-06" href="Quiz/quiz06/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-07" href="Quiz/quiz07/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-08" href="Quiz/quiz08/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-09" href="Quiz/quiz09/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-10" href="Quiz/quiz10/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-11" href="Quiz/quiz11/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-12" href="Quiz/quiz12/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-13" href="Quiz/quiz13/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-14" href="Quiz/quiz14/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-15" href="Quiz/quiz15/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-16" href="Quiz/quiz16/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-17" href="Quiz/quiz17/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="ht-18" href="Quiz/quiz18/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item href="Quiz/quiz01/data.js" id="js-01" media-type="application/javascript"/>
+		<item href="Quiz/quiz02/data.js" id="js-02" media-type="application/javascript"/>
+		<item href="Quiz/quiz03/data.js" id="js-03" media-type="application/javascript"/>
+		<item href="Quiz/quiz04/data.js" id="js-04" media-type="application/javascript"/>
+		<item href="Quiz/quiz05/data.js" id="js-05" media-type="application/javascript"/>
+		<item href="Quiz/quiz06/data.js" id="js-06" media-type="application/javascript"/>
+		<item href="Quiz/quiz07/data.js" id="js-07" media-type="application/javascript"/>
+		<item href="Quiz/quiz08/data.js" id="js-08" media-type="application/javascript"/>
+		<item href="Quiz/quiz09/data.js" id="js-09" media-type="application/javascript"/>
+		<item href="Quiz/quiz10/data.js" id="js-10" media-type="application/javascript"/>
+		<item href="Quiz/quiz11/data.js" id="js-11" media-type="application/javascript"/>
+		<item href="Quiz/quiz12/data.js" id="js-12" media-type="application/javascript"/>
+		<item href="Quiz/quiz13/data.js" id="js-13" media-type="application/javascript"/>
+		<item href="Quiz/quiz14/data.js" id="js-14" media-type="application/javascript"/>
+		<item href="Quiz/quiz15/data.js" id="js-15" media-type="application/javascript"/>
+		<item href="Quiz/quiz16/data.js" id="js-16" media-type="application/javascript"/>
+		<item href="Quiz/quiz17/data.js" id="js-17" media-type="application/javascript"/>
+		<item href="Quiz/quiz18/data.js" id="js-18" media-type="application/javascript"/>
+		<item id="imgquiz01-next-circle" href="Quiz/quiz01/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz01-back-circle" href="Quiz/quiz01/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz02-next-circle" href="Quiz/quiz02/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz02-back-circle" href="Quiz/quiz02/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz03-next-circle" href="Quiz/quiz03/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz03-back-circle" href="Quiz/quiz03/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz04-next-circle" href="Quiz/quiz04/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz04-back-circle" href="Quiz/quiz04/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz05-next-circle" href="Quiz/quiz05/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz05-back-circle" href="Quiz/quiz05/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz06-next-circle" href="Quiz/quiz06/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz06-back-circle" href="Quiz/quiz06/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz07-next-circle" href="Quiz/quiz07/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz07-back-circle" href="Quiz/quiz07/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz08-next-circle" href="Quiz/quiz08/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz08-back-circle" href="Quiz/quiz08/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz09-next-circle" href="Quiz/quiz09/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz09-back-circle" href="Quiz/quiz09/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz10-next-circle" href="Quiz/quiz10/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz10-back-circle" href="Quiz/quiz10/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz11-next-circle" href="Quiz/quiz11/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz11-back-circle" href="Quiz/quiz11/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz12-next-circle" href="Quiz/quiz12/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz12-back-circle" href="Quiz/quiz12/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz13-next-circle" href="Quiz/quiz13/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz13-back-circle" href="Quiz/quiz13/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz14-next-circle" href="Quiz/quiz14/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz14-back-circle" href="Quiz/quiz14/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz15-next-circle" href="Quiz/quiz15/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz15-back-circle" href="Quiz/quiz15/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz16-next-circle" href="Quiz/quiz16/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz16-back-circle" href="Quiz/quiz16/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz17-next-circle" href="Quiz/quiz17/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz17-back-circle" href="Quiz/quiz17/img/back-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz18-next-circle" href="Quiz/quiz18/img/next-circle.svg" media-type="image/svg+xml"/>
+		<item id="imgquiz18-back-circle" href="Quiz/quiz18/img/back-circle.svg" media-type="image/svg+xml"/>
+
+
+		<item id="bm1" href="Exam1/index.xhtml" media-type="application/xhtml+xml" properties="scripted"/>
+		<item id="aa2" href="Exam1/content/bookInfo.js" media-type="application/javascript"/>
+		<item id="aa3" href="Exam1/content/section_info.js" media-type="application/javascript"/>
+		<item id="aa4" href="Exam1/content/json/chapter01.json" media-type="application/javascript"/>
+		<item id="aa5" href="Exam1/content/json/chapter02.json" media-type="application/javascript"/>
+		<item id="aa6" href="Exam1/content/json/chapter03.json" media-type="application/javascript"/>
+		<item id="aa7" href="Exam1/content/json/chapter04.json" media-type="application/javascript"/>
+		<item id="aa8" href="Exam1/content/json/chapter05.json" media-type="application/javascript"/>
+		<item id="aa9" href="Exam1/content/json/chapter06.json" media-type="application/javascript"/>
+		<item id="aa10" href="Exam1/content/json/chapter07.json" media-type="application/javascript"/>
+		<item id="aa11" href="Exam1/content/json/chapter08.json" media-type="application/javascript"/>
+		<item id="aa12" href="Exam1/content/json/chapter09.json" media-type="application/javascript"/>
+		<item id="aa13" href="Exam1/content/json/chapter10.json" media-type="application/javascript"/>
+		<item id="aa14" href="Exam1/content/json/chapter11.json" media-type="application/javascript"/>
+		<item id="aa15" href="Exam1/content/json/chapter12.json" media-type="application/javascript"/>
+		<item id="aa16" href="Exam1/content/json/chapter13.json" media-type="application/javascript"/>
+		<item id="aa17" href="Exam1/content/json/chapter14.json" media-type="application/javascript"/>
+		<item id="aa18" href="Exam1/content/json/chapter15.json" media-type="application/javascript"/>
+		<item id="aa19" href="Exam1/content/json/chapter16.json" media-type="application/javascript"/>
+		<item id="aa20" href="Exam1/content/json/chapter17.json" media-type="application/javascript"/>
+		<item id="aa21" href="Exam1/content/json/chapter18.json" media-type="application/javascript"/>
+		<item id="aa72" href="Exam1/css/style.css" media-type="text/css"/>
+		<item id="aa76" href="Exam1/fonts/OPENSANS-BOLD.TTF" media-type="application/vnd.ms-opentype"/>
+		<item id="aa77" href="Exam1/fonts/OPENSANS-LIGHT.TTF" media-type="application/vnd.ms-opentype"/>
+		<item id="aa78" href="Exam1/fonts/OPENSANS-REGULAR.TTF" media-type="application/vnd.ms-opentype"/>
+		<item id="aa79" href="Exam1/fonts/OPENSANS-SEMIBOLD.TTF" media-type="application/vnd.ms-opentype"/>
+
+		<item id="aa80" href="Exam1/images/close_win_white.svg" media-type="image/svg+xml"/>
+
+		<item id="aa123" href="Exam1/images/attempts_help.svg" media-type="image/svg+xml"/>
+		<item id="aa124" href="Exam1/images/back-arrow.svg" media-type="image/svg+xml"/>
+		<item id="aa125" href="Exam1/images/back_help.svg" media-type="image/svg+xml"/>
+		<item id="aa126" href="Exam1/images/check_box.svg" media-type="image/svg+xml"/>
+		<item id="aa127" href="Exam1/images/check_box_checked.svg" media-type="image/svg+xml"/>
+		<item id="aa128" href="Exam1/images/check_box_withmark.svg" media-type="image/svg+xml"/>
+		<item id="aa129" href="Exam1/images/clock.jpg" media-type="image/jpeg"/>
+		<item id="aa130" href="Exam1/images/close_win.svg" media-type="image/svg+xml"/>
+		<item id="aa131" href="Exam1/images/correct.svg" media-type="image/svg+xml"/>
+		<item id="aa132" href="Exam1/images/flag_grey.svg" media-type="image/svg+xml"/>
+		<item id="aa133" href="Exam1/images/flag_main.svg" media-type="image/svg+xml"/>
+		<item id="aa134" href="Exam1/images/flag_org_big.svg" media-type="image/svg+xml"/>
+		<item id="aa135" href="Exam1/images/flag_org_small.svg" media-type="image/svg+xml"/>
+		<item id="aa136" href="Exam1/images/flip-icon2.svg" media-type="image/svg+xml"/>
+		<item id="aa137" href="Exam1/images/goto.svg" media-type="image/svg+xml"/>
+		<item id="aa138" href="Exam1/images/goto_help.svg" media-type="image/svg+xml"/>
+		<item id="aa139" href="Exam1/images/help.svg" media-type="image/svg+xml"/>
+		<item id="aa140" href="Exam1/images/help_help.svg" media-type="image/svg+xml"/>
+		<item id="aa141" href="Exam1/images/home.svg" media-type="image/svg+xml"/>
+		<item id="aa142" href="Exam1/images/home_help.svg" media-type="image/svg+xml"/>
+		<item id="aa143" href="Exam1/images/incorrect.svg" media-type="image/svg+xml"/>
+		<item id="aa144" href="Exam1/images/info_icon.svg" media-type="image/svg+xml"/>
+		<item id="aa145" href="Exam1/images/next.svg" media-type="image/svg+xml"/>
+		<item id="aa146" href="Exam1/images/next_help.svg" media-type="image/svg+xml"/>
+		<item id="aa147" href="Exam1/images/next_section.svg" media-type="image/svg+xml"/>
+		<item id="aa148" href="Exam1/images/pause.svg" media-type="image/svg+xml"/>
+		<item id="aa149" href="Exam1/images/pause_help.svg" media-type="image/svg+xml"/>
+		<item id="aa150" href="Exam1/images/play.svg" media-type="image/svg+xml"/>
+		<item id="aa151" href="Exam1/images/play_help.svg" media-type="image/svg+xml"/>
+		<item id="aa152" href="Exam1/images/previous.svg" media-type="image/svg+xml"/>
+		<item id="aa153" href="Exam1/images/print_result.svg" media-type="image/svg+xml"/>
+		<item id="aa154" href="Exam1/images/radio_btn.svg" media-type="image/svg+xml"/>
+		<item id="aa155" href="Exam1/images/radio_selected.svg" media-type="image/svg+xml"/>
+		<item id="aa156" href="Exam1/images/review_ques.svg" media-type="image/svg+xml"/>
+		<item id="aa157" href="Exam1/images/rvl_help.svg" media-type="image/svg+xml"/>
+		<item id="aa158" href="Exam1/images/submit_help.svg" media-type="image/svg+xml"/>
+		<item id="aa159" href="Exam1/images/timer_help.svg" media-type="image/svg+xml"/>
+		<item id="aa160" href="Exam1/images/view_img_help.svg" media-type="image/svg+xml"/>
+		<item id="aa161" href="Exam1/images/view_rslt_help.svg" media-type="image/svg+xml"/>
+		<item id="aa162" href="Exam1/includes/els/attempts.js" media-type="application/javascript"/>
+		<item id="aa163" href="Exam1/includes/els/bookmarkmenu.js" media-type="application/javascript"/>
+		<item id="aa164" href="Exam1/includes/els/const.js" media-type="application/javascript"/>
+		<item id="aa165" href="Exam1/includes/els/events.js" media-type="application/javascript"/>
+		<item id="aa166" href="Exam1/includes/els/header.js" media-type="application/javascript"/>
+		<item id="aa167" href="Exam1/includes/els/mainselection.js" media-type="application/javascript"/>
+		<item id="aa168" href="Exam1/includes/els/mastercontroller.js" media-type="application/javascript"/>
+		<item id="aa169" href="Exam1/includes/els/mcm.js" media-type="application/javascript"/>
+		<item id="aa170" href="Exam1/includes/els/mcms.js" media-type="application/javascript"/>
+		<item id="aa171" href="Exam1/includes/els/mcmsviewonly.js" media-type="application/javascript"/>
+		<item id="aa172" href="Exam1/includes/els/mcq.js" media-type="application/javascript"/>
+		<item id="aa173" href="Exam1/includes/els/mcqtable.js" media-type="application/javascript"/>
+		<item id="aa174" href="Exam1/includes/els/mcqtableviewonly.js" media-type="application/javascript"/>
+		<item id="aa175" href="Exam1/includes/els/mcqviewonly.js" media-type="application/javascript"/>
+		<item id="aa176" href="Exam1/includes/els/navigation.js" media-type="application/javascript"/>
+		<item id="aa177" href="Exam1/includes/els/popupmanager.js" media-type="application/javascript"/>
+		<item id="aa178" href="Exam1/includes/els/questioncontroller.js" media-type="application/javascript"/>
+		<item id="aa179" href="Exam1/includes/els/questionmenu.js" media-type="application/javascript"/>
+		<item id="aa180" href="Exam1/includes/els/reviewquestions.js" media-type="application/javascript"/>
+		<item id="aa181" href="Exam1/includes/els/summary.js" media-type="application/javascript"/>
+		<item id="aa182" href="Exam1/includes/els/timecontroller.js" media-type="application/javascript"/>
+		<item id="aa183" href="Exam1/includes/external/jquery-min.js" media-type="application/javascript"/>
+		<item id="aa184" href="Exam1/includes/external/jquery-ui.js" media-type="application/javascript"/>
+		<item id="aa185" href="Exam1/includes/external/jquery.ui.touch-punch.min.js" media-type="application/javascript"/>
+		<item id="aa186" href="Exam1/includes/els/click_n_place.js" media-type="application/javascript"/>
+		<item id="aa186_1" href="Exam1/includes/els/click_n_place_viewonly.js" media-type="application/javascript"/>
+		<item id="aa187" href="Exam1/images/garbage_trash_icon.png" media-type="image/png"/>
+		<item id="aa188" href="Exam1/images/zoom-in.png" media-type="image/png"/>
+		<item id="aa189" href="Exam1/images/zoom-out.png" media-type="image/png"/>
+
+
+	</manifest>
+	<spine toc="ncx">
+		<itemref idref="cvi"/>
+		<itemref idref="tp"/>
+		<itemref idref="cop"/>
+		<itemref idref="pre"/>
+		<itemref idref="pre1"/>
+		<itemref idref="pre2"/>
+		<itemref idref="ack"/>
+		<itemref idref="contrib"/>
+		<itemref idref="abb"/>
+		<itemref idref="toc"/>
+		<itemref idref="ch001"/>
+		<itemref idref="ht-01"/>
+		<itemref idref="ch002"/>
+		<itemref idref="ht-02"/>
+		<itemref idref="ch003"/>
+		<itemref idref="ht-03"/>
+		<itemref idref="ch004"/>
+		<itemref idref="ht-04"/>
+		<itemref idref="ch005"/>
+		<itemref idref="ht-05"/>
+		<itemref idref="ch006"/>
+		<itemref idref="ht-06"/>
+		<itemref idref="ch007"/>
+		<itemref idref="ht-07"/>
+		<itemref idref="ch008"/>
+		<itemref idref="ht-08"/>
+		<itemref idref="ch009"/>
+		<itemref idref="ht-09"/>
+		<itemref idref="ch010"/>
+		<itemref idref="ht-10"/>
+		<itemref idref="ch011"/>
+		<itemref idref="ht-11"/>
+		<itemref idref="ch012"/>
+		<itemref idref="ht-12"/>
+		<itemref idref="ch013"/>
+		<itemref idref="ht-13"/>
+		<itemref idref="ch014"/>
+		<itemref idref="ht-14"/>
+		<itemref idref="ch015"/>
+		<itemref idref="ht-15"/>
+		<itemref idref="ch016"/>
+		<itemref idref="ht-16"/>
+		<itemref idref="ch017"/>
+		<itemref idref="ht-17"/>
+		<itemref idref="ch018"/>
+		<itemref idref="ht-18"/>
+		<itemref idref="bm1"/>
+		<itemref idref="Index"/>
+	</spine>
+</package>
