@@ -24,25 +24,37 @@ var MainSelection = function() {
         oHtml = $('<div>', {
             id: 'maincontainer'
         });
-        var topHeading1 = $('<h2>', {
-            class: 'topHeading1 tabindex'
-        });
-        topHeading1.append(Const.topTitle1);
-		topHeading1.attr("aria-label",Const.topTitle1);
-        var topHeading2 = $('<h1>', {
-            class: 'topHeading2 tabindex'
-        });
-        topHeading2.append(Const.topTitle2);
+
         topDiv = $('<div>', {
             class: 'topDiv'
         });
-		topHeading2.attr("aria-label",Const.topTitle2);
-        topDiv.append(topHeading1);
-        topDiv.append(topHeading2);
-        topDiv.append('<hr/>');
-       // topDiv.append('<h2 class="authorName tabindex">' + Const.authorName + '</h2>');
-        topDiv.append('<h4 class="editionText tabindex" aria-label="' + Const.editionText + '">' + Const.editionText + '</h4>');
-
+        if(Const.topTitle1.trim() !== ""){
+            var topHeading1 = $('<h1>', {
+                class: 'topHeading1 tabindex'
+            });
+            topHeading1.append(Const.topTitle1);
+            topHeading1.attr("aria-label",Const.topTitle1);        
+            topDiv.append(topHeading1);
+        }
+        
+        if(Const.topTitle2.trim() !== ""){  
+            var topHeading2 = $('<h2>', {
+                class: 'topHeading2 tabindex'
+            });
+            if(Const.topTitle1.trim() == ""){   
+                topHeading2 = $('<h1>', {
+                    class: 'topHeading2 tabindex'
+                });   
+            }
+            topHeading2.append(Const.topTitle2);        
+            topHeading2.attr("aria-label",Const.topTitle2);
+            topDiv.append(topHeading2);
+        }
+        if(Const.editionText.trim() !== ""){        
+            topDiv.append('<hr/>');
+        // topDiv.append('<h2 class="authorName tabindex">' + Const.authorName + '</h2>');
+            topDiv.append('<h3 class="editionText tabindex" aria-label="' + Const.editionText + '">' + Const.editionText + '</h3>');
+        }
         bottomDiv = $('<div>', {
             class: 'bottomDiv '
         });
@@ -52,8 +64,6 @@ var MainSelection = function() {
         homeButtonContainer = $('<div>', {
             class: 'home-button-container'
         });
-
-
 
         selectModelabel = $("<label/>", {
             class: 'select_option_label'
@@ -113,7 +123,9 @@ var MainSelection = function() {
             id: 'studyBtnInfo',
             class: 'studyBtnInfo tabindex',
 			title:'Information',
-			alt:'Infomation'
+			alt:'Infomation',
+            role:"button",
+            "aria-label": "Press Enter to listen to the information"
         });
 
         studyModeBtn = $('<div>', {
@@ -123,7 +135,6 @@ var MainSelection = function() {
         studyModeBtn.html('Study Mode');
         studyModeDiv.append(studyModeBtn);
         studyModeDiv.append(studyBtnInfo);
-		studyBtnInfo.attr("aria-label","Press Enter to listen to the information");
 
         examModeDiv = $('<div>', {
             class: 'button'

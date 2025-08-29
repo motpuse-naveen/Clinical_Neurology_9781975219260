@@ -333,7 +333,7 @@ $(document).ready(function() {
             if(isMac){
                 var heading = $('.chapter_heading').attr('aria-label');
                 $('.macp').remove();
-                $('#chapter_heading').parent().prepend('<p class="macp" id="chapter_heading" aria-label="'+heading+'"></p>');
+                $('#chapter_heading').parent().prepend('<p class="macp" role="heading" aria-level="1" id="chapter_heading" aria-label="'+heading+'"></p>');
             }
         });    
     }

@@ -149,9 +149,9 @@ body:not(.show-focus-outlines) [tabindex]:focus {
   /*background: linear-gradient(to right, #d3f5ff , #85deee); Standard syntax (must be last) */
 }
 
-#maincontainer .topHeading1 {
+#maincontainer h1.topHeading1 {
   font-weight: normal;
-  font-size: 24px;
+  font-size: 48px;
   font-family: "OpenSans-Light";
   color: white;
 }
@@ -161,7 +161,12 @@ body:not(.show-focus-outlines) [tabindex]:focus {
   font-family: "OpenSans-Light";
   color: white;
 }
-
+#maincontainer h2.topHeading2 {
+  font-weight: normal;
+  font-size: 24px;
+  font-family: "OpenSans-Light";
+  color: white;
+}
 #maincontainer .topDiv hr {
   border: none;
   border-bottom: 1px solid #71c3cc;
@@ -219,6 +224,9 @@ body:not(.show-focus-outlines) [tabindex]:focus {
   /*border: 2px solid #560f37;*/
   margin-bottom: -12px;
   cursor: pointer;
+}
+#maincontainer button.studyBtnInfo{
+  border: 0;
 }
 #maincontainer .bottomDiv {
   /*padding: 0 45px;*/
